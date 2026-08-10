@@ -1,0 +1,60 @@
+.AA{
+    justify-content: space-between;
+    display: flex;
+    gap: 100px;
+    height: 100px;
+    text-align: center;
+    padding: 10px;
+}
+.BB{
+    text-align: center;
+    margin-top: 30px;
+}
+.CC{
+    background-color: pink;
+    text-align: center;
+    width: 500px;
+    margin-left: 70px;
+}
+.DD{
+    display: flex;
+    gap: 50px;
+    text-align: center;
+}
+.EE{
+    display: flex;
+    gap: 50px;
+}
+.GG{
+    display: flex;
+    gap: 50px;
+}
+.HH{
+    display: flex;
+    gap: 50px;
+    height: 200px;
+    padding: 10px;
+}
+.jj{
+    border-color: red;
+    color: red;
+}
+.YY{
+    background-color: blue;
+    text-align: center;
+}
+.UU{
+    border: 2px red;
+}
+.RR{
+    padding: 10px;
+}
+.WW{
+    height: 100px;
+    width: 200px;
+    border: 1px black;
+}
+.QQ{
+    width: 200px;
+    border: 1px black;
+}
